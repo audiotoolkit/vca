@@ -254,3 +254,6 @@ Total: 50 modified, 6 added, 24 byte-identical, 0 removed.
 - Results day page: 2026 key dates and official links.
 - Practice tasks and weighted-target example on 16 subject pages; content-check note on About.
 - Not done: indexing (needs real domain/operator/email), VTAC data tables (needs permission), 2027 weights (needs VCAA check).
+- Light/dark toggle (light by default, choice remembered).
+- Renamed visible brand to ScorePlan (name availability and trademark not verified).
+- Subject pages: self-check questions, 2027 confirmation note.

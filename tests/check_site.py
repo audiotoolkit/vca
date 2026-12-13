@@ -12,7 +12,7 @@ for f in pages:
   if t.get('type')=='application/ld+json':
    try:json.loads(t.string)
    except Exception as e:errors.append(f'{f.name}: JSON-LD {e}')
-  else:check(t.get('src') in ['app.js','data.js'],'unexpected script')
+  else:check(t.get('src') in ['app.js','data.js','theme.js'],'unexpected script')
  for a in s.select('a[href],link[href],script[src],img[src]'):
   u=urlsplit(a.get('href',a.get('src','')))
   if u.scheme or u.netloc:continue
@@ -22,7 +22,7 @@ for f in pages:
   if dest.suffix=='.html' and dest!=f:inbound[dest.name]+=1
   if dest.exists() and dest.suffix=='.html' and u.fragment:check(B(dest.read_text(),'html.parser').find(id=unquote(u.fragment)) is not None,'missing fragment '+u.path+'#'+u.fragment)
 print('HTML pages:',len(pages));print('Duplicate titles:',[x for x,n in collections.Counter(titles).items() if n>1]);print('Duplicate descriptions:',[x for x,n in collections.Counter(descriptions).items() if n>1]);print('No inbound links (utility pages may be intentional):',[f.name for f in pages if not inbound[f.name]]);print('Static errors:',len(errors));print('\n'.join(errors));
-for f in ('app.js','data.js'):subprocess.run(['node','--check',str(p/f)],check=True)
+for f in ('app.js','data.js','theme.js'):subprocess.run(['node','--check',str(p/f)],check=True)
 assert len(titles)==len(set(titles)), 'Duplicate titles'
 assert len(descriptions)==len(set(descriptions)), 'Duplicate descriptions'
 assert not errors

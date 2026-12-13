@@ -29,7 +29,7 @@ for f in sorted(p.glob('*.html')):
  if f.name not in ['index.html','404.html']:
   tag=s.new_tag('script',type='application/ld+json');tag.string=json.dumps({'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':base+'/'},{'@type':'ListItem','position':2,'name':s.main.h1.get_text(),'item':url}]},ensure_ascii=True);s.head.append(tag)
  if s.main.article:
-  tag=s.new_tag('script',type='application/ld+json');tag.string=json.dumps({'@context':'https://schema.org','@type':'Article','headline':s.main.h1.get_text(),'author':{'@type':'Organization','name':'StudyScore AU','url':base+'/'},'dateModified':'2026-12-11','mainEntityOfPage':url},ensure_ascii=True);s.head.append(tag)
+  tag=s.new_tag('script',type='application/ld+json');tag.string=json.dumps({'@context':'https://schema.org','@type':'Article','headline':s.main.h1.get_text(),'author':{'@type':'Organization','name':'ScorePlan','url':base+'/'},'dateModified':'2026-12-11','mainEntityOfPage':url},ensure_ascii=True);s.head.append(tag)
  for tag in s.select('script[type="application/ld+json"]'):hashes.add("'sha256-"+__import__('base64').b64encode(hashlib.sha256(tag.string.encode()).digest()).decode()+"'")
  f.write_text(str(s));
  if f.name not in ('404.html','feedback-thanks.html','exam-marks-calculator.html'):urls.append(url)
