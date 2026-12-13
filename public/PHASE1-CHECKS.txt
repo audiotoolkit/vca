@@ -1,0 +1,13 @@
+44 {
+  "broken_links": [],
+  "missing_meta": [],
+  "duplicate_titles": [],
+  "duplicate_descriptions": [],
+  "noindex_missing": [],
+  "inline_executable_or_style": [],
+  "external_scripts": [],
+  "invalid_jsonld": []
+}
+sitemap [] ads.txt False
+jsonld count 78
+node --check public/app.js: PASS

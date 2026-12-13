@@ -1,0 +1,26 @@
+Priority order,Guide or expansion,Seed keyword,Reported maximum volume,Calculator or existing page,Editorial brief
+1,How to read VCE grade distributions by year,vce grade distribution 2024,1600,grade-distributions.html,Explain grade bands and finding archived reports
+2,Methods grade distribution: interpreting exam results,methods grade distribution,880,methods-grade-distribution.html,Expand existing guide with worked interpretation
+3,Chemistry grade distributions explained,chemistry grade distribution 2024,260,chemistry-study-score-calculator.html,Distinguish grades from raw scores
+4,English grade distribution explained,vce english grade distribution,260,english-study-score-calculator.html,Read English assessment distributions
+5,Biology grade distributions explained,biology grade distribution,170,biology-study-score-calculator.html,Interpret distributions and plan revision
+6,Accounting grade distribution explained,accounting grade distribution,210,accounting-study-score-calculator.html,Interpret historical assessment bands
+7,Physics exam papers: revision workflow,vcaa physics exams,320,physics-study-score-calculator.html,Use official papers and examiner feedback
+8,Physics grade distributions explained,physics grade distribution 2024,140,physics-study-score-calculator.html,Explain assessment context
+9,How to read the 2025 VCE scaling report,vce scaling report 2025,720,study-score-scaling-calculator.html,Find and compare official rows
+10,2026 VCAA grade distributions: where to find them,vcaa grade distributions 2026,260,grade-distributions.html,Publish only after release confirmation
+11,Raw score versus scaled score,raw score calculator,320,raw-vs-scaled.html,Expand existing guide; no duplicate
+12,What is a study score?,what is a study score,210,how-study-scores-work.html,Expand existing guide
+13,What does a study score of 20 mean?,study score of 20,260,good-study-score.html,Add section to existing guide
+14,Can SAC and exam marks predict a study score?,study score calculator sac exam,170,index.html,Explain missing statewide rank
+15,How to calculate exam marks needed for a target,marks calculator,320,exam-mark-calculator.html,Worked weighted marks example
+16,Understanding VCAA results day,vcaa results,320,blog.html,Official access and result terminology
+17,Understanding VCE ATAR scores,vce atar scores,210,atar-calculator.html,Explain aggregate and rank
+18,"How to compare four, five and six studies",atar calculator vce,4400,atar-calculator.html,Show illustrative increments
+19,How SAC moderation changes results,sac vce,170,sac-moderation.html,Expand existing guide
+20,What if my SAC rank is low?,sac vce,170,percentile-calculator.html,Distinguish school and statewide rank
+21,How to interpret a target of 40,study score predictor,260,target-study-score-calculator.html,Scenario planning without accuracy claims
+22,How English contributes to the ATAR,vce atar calculator,2400,atar-aggregate-calculator.html,Explain eligibility with official references
+23,How to build a VCE revision plan from marks,vce scores,480,tools.html,Use three scenarios and past papers
+24,How to compare scaling across years,scaling report vce,210,study-score-scaling-calculator.html,Use original report links
+25,How to use a VCE calculator without official results,study score calculator,18100,index.html,Explain assumptions; add homepage section

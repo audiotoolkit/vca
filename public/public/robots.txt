@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://scoreplan.netlify.app/sitemap.xml

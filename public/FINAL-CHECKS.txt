@@ -1,0 +1,31 @@
+StudyScore AU release candidate | 11 December 2026
+HTML pages: 55
+Duplicate titles: []
+Duplicate descriptions: []
+No inbound links (utility pages may be intentional): ['404.html', 'feedback-thanks.html']
+Static errors: 0
+
+score 30 / 50 PASS
+target-form 50.0 percentile PASS
+marks-form 75.00% PASS
+marks-form cannot exceed PASS
+exam-form 83.33% PASS
+rank-form 99.50% PASS
+manual-scale 37.00 PASS
+aggregate-form 155.50 PASS
+ATAR maths group restriction PASS
+English/EAL equivalence PASS
+Missing English validation PASS
+16 subject weight totals PASS
+Candidate sitemap: 53 unique canonical URLs; valid XML; not published while noindex is active.
+Strict CSP, noindex, no ads.txt, no remote scripts, historical data restrictions: PASS
+All 48 original HTML URLs preserved; CSP, data.js and redirects byte-identical.
+
+Offline Chromium browser test (tests/render_check.py):
+Rendered 55 pages at 1280
+Rendered 55 pages at 768
+Rendered 55 pages at 375
+Starting interactive checks
+Calculator UI interactions passed; errors: []
+PASS: subject inputs, 16 subject pages, percentile, target, required exam marks, marks percentage, manual scaling, aggregate, named ATAR, scenario comparison, mobile menu. No horizontal overflow or captured page errors in offline test.
+LIMITATIONS: local HTML/CSS/JS injection bypasses HTTP and CSP; normal Chromium navigation was blocked by environment. No live Netlify form, storage/clipboard, actual PDF print, Lighthouse, axe, physical device, full accessibility or deployed CSP verification. No licensed historical data or validated predictive model. No full editorial uniqueness audit.

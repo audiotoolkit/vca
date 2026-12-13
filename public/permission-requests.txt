@@ -1,0 +1,11 @@
+VCAA: vcaa.copyright@education.vic.gov.au
+Subject: Permission enquiry for VCE assessment and statistical data on StudyScore AU
+Dear Copyright Manager,
+StudyScore AU is an independent educational website in development for Victorian VCE students. The site is intended to be commercial and ad-supported, including potential Google AdSense advertising. We request permission specifically for this commercial use. We would like to request written permission to display assessment weightings and selected historical graded assessment distributions, and use those data in interactive planning calculators. The sources are the VCE and VET assessment summary and annual VCE statistical information. The tools would identify VCAA as the source, link to original reports, specify the year and distinguish estimates from official results. Please advise permitted uses, attribution wording, any restrictions on public or future commercial use, and whether a separate application is required. We can provide operator details and a preview when available.
+Kind regards, StudyScore AU project team
+
+VTAC: submit via https://vtac.edu.au/contact/email (request forwarding to copyright officer)
+Subject: Permission enquiry for historical VTAC scaling and aggregate-to-ATAR reference data
+Dear VTAC team,
+StudyScore AU is an independent educational website in development. The site is intended to be commercial and ad-supported, including potential Google AdSense advertising. We request permission specifically for this commercial use. We would like written permission to reproduce selected historical scaling reference values and aggregate-to-ATAR thresholds from VTAC annual reports, including the 2026 Scaling Report, in interactive calculators and subject comparisons. We intend to identify VTAC and the report year, link to the original reports, and label interpolation and historical bands as estimates rather than official results. Please advise licensing conditions, attribution, permitted transformations and any restrictions on public or future commercial use. We can provide operator details and a preview when available.
+Kind regards, StudyScore AU project team
