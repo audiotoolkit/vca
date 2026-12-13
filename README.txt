@@ -9,7 +9,7 @@ QUICK DEPLOY (preview)
 4. Preview remains noindex and robots.txt allows crawlers to see that directive. No ads, analytics or tracking have been enabled.
 
 PUBLIC SEARCH LAUNCH
-Owner action is required: choose the real HTTPS origin, operator identity and a monitored email address. The existing canonical host studyscore-au.netlify.app was retained from the source; ownership has not been confirmed. The root sitemap.xml is a valid candidate sitemap for that origin, outside public/ intentionally, and must not be submitted while noindex is active.
+Owner action is required: choose the real HTTPS origin, operator identity and a monitored email address. The existing canonical host scoreplan.netlify.app was retained from the source; ownership has not been confirmed. The root sitemap.xml is a valid candidate sitemap for that origin, outside public/ intentionally, and must not be submitted while noindex is active.
 Install the small Python dependency if needed: python -m pip install -r requirements.txt
 Run: python configure-domain.py https://YOUR-REAL-DOMAIN --operator 'REAL OPERATOR' --email 'REAL EMAIL'
 After approving the site for search indexing, repeat with --approve-indexing. This creates public/sitemap.xml, updates robots.txt, canonical and social URLs, structured data, operator details and eligible page robots directives. No manual HTML coding is needed. Commit and redeploy the updated public/ files. Verify the published sitemap and Search Console ownership. Do not publish the private research files or drafts.
