@@ -1,0 +1,7 @@
+{
+  "status": "not bundled: permission and validation pending",
+  "sources": ["https://vtac.edu.au/reports", "https://vtac.edu.au/guides/atar-scaling-guide-2026"],
+  "scalingPoints": [],
+  "aggregateThresholds": [],
+  "requiredFields": {"scalingPoints": ["year", "subject", "raw", "scaled", "sourceUrl"], "aggregateThresholds": ["year", "aggregate", "atar", "sourceUrl"]}
+}

@@ -1,0 +1,95 @@
+Phase 1 batch 2 automated checks
+48 deployed HTML pages; 1 non-deployed draft
+{
+  "broken_links": [],
+  "missing_meta": [],
+  "duplicate_titles": [],
+  "duplicate_descriptions": [],
+  "noindex_missing": [],
+  "inline_script_style": [],
+  "external_scripts": [],
+  "invalid_jsonld": [],
+  "aria_current": [],
+  "guide_checks": []
+}
+Guide word counts (article text, including diagram and labels): {
+  "accounting-grade-distribution.html": 814,
+  "physics-exam-papers.html": 832,
+  "physics-grade-distribution.html": 820,
+  "vce-scaling-report-2025.html": 813,
+  "vcaa-grade-distributions-2026.html": 777
+}
+Incoming links: {
+  "accounting-grade-distribution.html": [
+    "accounting-study-score-calculator.html",
+    "blog.html",
+    "grade-distributions.html"
+  ],
+  "physics-exam-papers.html": [
+    "blog.html",
+    "exam-preparation.html",
+    "physics-grade-distribution.html",
+    "physics-study-score-calculator.html"
+  ],
+  "physics-grade-distribution.html": [
+    "blog.html",
+    "grade-distributions.html",
+    "physics-study-score-calculator.html"
+  ],
+  "vce-scaling-report-2025.html": [
+    "blog.html",
+    "raw-vs-scaled.html",
+    "study-score-scaling-calculator.html"
+  ]
+}
+6 pages with matching header nav link, 42 with no matching header link. Zero current footer links. Breadcrumb non-link markers preserved.
+node --check public/app.js: PASS
+CSP, app.js and data.js byte-identical to batch 1; no sitemap.xml or ads.txt.
+Layout-only changed HTML files (outside header/footer byte-identical): 37
+public/404.html
+public/about.html
+public/atar-aggregate-calculator.html
+public/atar-calculator.html
+public/biology-grade-distribution.html
+public/biology-study-score-calculator.html
+public/business-management-study-score-calculator.html
+public/chemistry-grade-distribution.html
+public/chemistry-study-score-calculator.html
+public/economics-study-score-calculator.html
+public/english-grade-distribution.html
+public/english-language-study-score-calculator.html
+public/english-study-score-calculator.html
+public/exam-mark-calculator.html
+public/feedback-thanks.html
+public/feedback.html
+public/general-mathematics-study-score-calculator.html
+public/good-study-score.html
+public/health-and-human-development-study-score-calculator.html
+public/how-study-scores-work.html
+public/how-to-calculate-atar.html
+public/index.html
+public/legal-studies-study-score-calculator.html
+public/literature-study-score-calculator.html
+public/mathematical-methods-study-score-calculator.html
+public/methods-grade-distribution.html
+public/percentile-calculator.html
+public/physical-education-study-score-calculator.html
+public/privacy.html
+public/psychology-study-score-calculator.html
+public/sac-moderation.html
+public/specialist-mathematics-study-score-calculator.html
+public/subjects.html
+public/target-study-score-calculator.html
+public/terms.html
+public/tools.html
+public/what-sac-marks-for-40.html
+HTML files also changed outside header/footer: 7
+public/accounting-study-score-calculator.html
+public/blog.html
+public/exam-preparation.html
+public/grade-distributions.html
+public/physics-study-score-calculator.html
+public/raw-vs-scaled.html
+public/study-score-scaling-calculator.html
+Rebuild idempotence: PASS (two consecutive runs compared using SHA-256 of all public files).
+No external HTTP link availability or deployed rendering implied. Draft links are intended for public/ after release.
